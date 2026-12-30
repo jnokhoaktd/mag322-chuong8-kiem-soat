@@ -1,202 +1,46 @@
 export const SLIDES_META = [
-  {
-    num: 1,
-    section: 'MỞ ĐẦU',
-    title: 'Trang bìa: Chương 8 — Chức năng Kiểm soát',
-    theme: 'dark',
-    notes: 'Chào lớp và giới thiệu chủ đề Chương 8 (MAG322): Chức năng Kiểm soát — mắt xích cuối cùng giúp biến kế hoạch thành kết quả thực tế.',
-    prompt: 'Khởi động nhanh: Theo bạn, một kế hoạch hoàn hảo có tự động mang lại kết quả hoàn hảo không?'
-  },
-  {
-    num: 2,
-    section: 'MỞ ĐẦU',
-    title: 'Khởi động đối đáp: Quán trà sữa giảm 30% doanh thu',
-    theme: 'light',
-    notes: 'Cho sinh viên giơ tay chọn 1 trong 4 phương án rồi bấm trực tiếp vào từng thanh để tăng số bình chọn live. Sau đó chốt: Muốn cứu doanh thu phải đo lường và tìm nguyên nhân — đó chính là Kiểm soát!',
-    prompt: 'Nếu quán trà sữa của bạn bất ngờ giảm 30% doanh thu tháng này, bạn bấm chọn hành động nào đầu tiên?'
-  },
-  {
-    num: 3,
-    section: 'MỞ ĐẦU',
-    title: 'Bản đồ 6 chặng khám phá Chương 8',
-    theme: 'dark',
-    notes: 'Giới thiệu nhanh lộ trình 6 phần từ Khái niệm, Lĩnh vực, Loại hình, Quy trình, 6 Công cụ QC đến Triết lý SOPs & Case thực chiến. Có thể bấm vào bất kỳ thẻ nào để nhảy tới phần đó.',
-    prompt: 'Trong 6 chặng này, bạn tò mò nhất về công cụ nào trong thực tế doanh nghiệp?'
-  },
-  {
-    num: 4,
-    section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC',
-    title: 'Case thực tế: Thất bại vì thiếu kiểm soát',
-    theme: 'light',
-    notes: 'Kể nhanh case chuỗi F&B thất thoát nguyên liệu và sự cố Samsung Galaxy Note 7 vì thiếu kiểm soát khâu kiểm định pin. Mời lớp trả lời câu hỏi đối đáp trước khi lật gợi ý.',
-    prompt: 'Kế hoạch rất đẹp, nhân viên rất chăm, vậy lỗ hổng thực sự nằm ở đâu?'
-  },
-  {
-    num: 5,
-    section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC',
-    title: 'Định nghĩa & 4 Mục tiêu cốt lõi của Kiểm soát',
-    theme: 'light',
-    notes: 'Nhấn mạnh chuỗi 4 động từ cốt lõi: Đo lường → So sánh tiêu chuẩn → Phát hiện sai lệch & nguyên nhân → Điều chỉnh kịp thời. Bấm lật 4 thẻ mục tiêu.',
-    prompt: 'Kiểm soát chỉ làm sau khi sự việc đã xong, đúng hay sai?'
-  },
-  {
-    num: 6,
-    section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC',
-    title: 'Hoạch định vs. Kiểm soát — Cặp song sinh quản trị',
-    theme: 'dark',
-    notes: 'Phân tích mối quan hệ hai chiều: Hoạch định đặt chuẩn đầu ra; Kiểm soát đối chiếu thực tế với chuẩn đó và phản hồi ngược lại để điều chỉnh kế hoạch kỳ sau.',
-    prompt: 'Điều gì xảy ra nếu doanh nghiệp chỉ có Hoạch định mà không có Kiểm soát?'
-  },
-  {
-    num: 7,
-    section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC',
-    title: '5 Nguyên tắc kiểm tra hiệu quả',
-    theme: 'light',
-    notes: 'Bấm lần lượt vào 5 thẻ để hiện ví dụ doanh nghiệp thực tế cho từng nguyên tắc: Trọng điểm, Khách quan, Hiệu quả kinh tế, Đưa tới hành động, Phù hợp thực tế.',
-    prompt: 'Theo bạn, nguyên tắc nào dễ bị vi phạm nhất tại các doanh nghiệp nhỏ ở Việt Nam?'
-  },
-  {
-    num: 8,
-    section: 'PHẦN 1 · MINI-GAME #1',
-    title: 'Mini-game #1: Bắt bệnh nguyên tắc kiểm soát',
-    theme: 'dark',
-    notes: 'Đọc từng tình huống hài hước, mời đại diện 2 đội trả lời và cộng điểm trên Scoreboard ở thanh Presenter Bar. Bấm chọn đáp án để kích hoạt pháo hoa!',
-    prompt: 'Tình huống này đang vi phạm nguyên tắc kiểm tra nào trong 5 nguyên tắc vừa học?'
-  },
-  {
-    num: 9,
-    section: 'PHẦN 2 · NỘI DUNG KIỂM TRA',
-    title: 'Dashboard 4 lĩnh vực kiểm tra trong doanh nghiệp',
-    theme: 'light',
-    notes: 'Chuyển lần lượt qua 4 tab: Sản xuất (Vinamilk), Marketing (Shopee/TikTok Shop), Nhân sự và Tài chính – Kế toán để thấy kiểm soát phủ khắp mọi phòng ban.',
-    prompt: 'Trong 4 lĩnh vực này, sinh viên ngành Ngân hàng – Tài chính sẽ tiếp xúc nhiều nhất với chỉ số nào?'
-  },
-  {
-    num: 10,
-    section: 'PHẦN 3 · CÁC LOẠI HÌNH KIỂM SOÁT',
-    title: 'Phân loại theo thời điểm: Từ quán cà phê đến lý thuyết',
-    theme: 'light',
-    notes: 'Lấy ví dụ chuỗi Highlands/Phúc Long: kiểm tra hạt cà phê đầu vào (Ngăn ngừa), quản lý đứng quầy (Đồng thời), khảo sát hài lòng (Phản hồi) và chốt P&L tháng (Tài chính).',
-    prompt: 'Trong 3 loại Ngăn ngừa, Đồng thời và Phản hồi, loại nào ít tốn chi phí khắc phục nhất?'
-  },
-  {
-    num: 11,
-    section: 'PHẦN 3 · CÁC LOẠI HÌNH KIỂM SOÁT',
-    title: 'Phân loại theo cơ chế kiểm tra',
-    theme: 'dark',
-    notes: 'Ba cơ chế từ cứng đến mềm: Kiểm tra đầu ra (con số), Kiểm tra hành vi (giám sát, MBO, SOPs) và Kiểm tra văn hóa doanh nghiệp (tự giác qua giá trị chung).',
-    prompt: 'Khi nhân viên làm việc từ xa (WFH), cơ chế kiểm tra nào phát huy tác dụng tốt nhất?'
-  },
-  {
-    num: 12,
-    section: 'PHẦN 3 · CÁC LOẠI HÌNH KIỂM SOÁT',
-    title: 'Kiểm tra tài chính: 3 Báo cáo & 4 Tỷ số năng lực',
-    theme: 'light',
-    notes: 'Điểm qua 3 báo cáo tài chính nền tảng và 4 nhóm tỷ số. Đặt câu hỏi đối đáp về nghịch lý "lãi trên sổ sách vẫn phá sản" rồi lật đáp án: Thanh khoản / Dòng tiền!',
-    prompt: 'Công ty báo lãi lớn trên sổ sách nhưng vẫn phá sản — họ đang thiếu điều gì?'
-  },
-  {
-    num: 13,
-    section: 'PHẦN 3 · TƯƠNG TÁC MÔ PHỎNG',
-    title: 'Phân tích Điểm hòa vốn (Interactive Break-Even)',
-    theme: 'light',
-    notes: 'Kéo trực tiếp 3 thanh trượt (Giá bán, Chi phí cố định, Chi phí biến đổi) trước lớp để minh họa cách Điểm hòa vốn dịch chuyển theo thời gian thực.',
-    prompt: 'Nếu giá thuê mặt bằng (chi phí cố định) tăng 20%, quán cần bán thêm bao nhiêu ly để hòa vốn?'
-  },
-  {
-    num: 14,
-    section: 'PHẦN 3 · MINI-GAME #2',
-    title: 'Mini-game #2: Định vị nhanh loại kiểm soát',
-    theme: 'dark',
-    notes: 'Mở 4 tình huống thực tế lần lượt, bấm Timer 15s và mời các đội phân loại vào Ngăn ngừa / Đồng thời / Phản hồi / Văn hóa DN.',
-    prompt: 'Tình huống này thuộc loại hình kiểm soát nào? Giải thích ngắn gọn vì sao!'
-  },
-  {
-    num: 15,
-    section: 'PHẦN 4 · QUY TRÌNH KIỂM SOÁT',
-    title: 'Quy trình kiểm soát 4 bước chuẩn quản trị',
-    theme: 'light',
-    notes: 'Mở đầu bằng case kiểm soát KPI doanh số cửa hàng (mục tiêu 500 triệu/tháng, thực đạt 410 triệu) rồi bấm lần lượt qua 4 bước quy trình.',
-    prompt: 'Nếu thực tế thấp hơn tiêu chuẩn 18%, bước tiếp theo là phạt nhân viên hay phân tích nguyên nhân?'
-  },
-  {
-    num: 16,
-    section: 'PHẦN 4 · QUY TRÌNH KIỂM SOÁT',
-    title: 'Vòng phản hồi kiểm tra 8 bước',
-    theme: 'dark',
-    notes: 'Bấm lần lượt từ bước 1 đến bước 8 trên vòng tròn phản hồi khép kín để lớp nắm rõ trình tự logic từ Công tác mong muốn đến Sửa đổi.',
-    prompt: 'Bước nào trong 8 bước quyết định việc sai lệch có lặp lại ở chu kỳ sau hay không?'
-  },
-  {
-    num: 17,
-    section: 'PHẦN 4 · QUY TRÌNH KIỂM SOÁT',
-    title: 'Xử lý sau kiểm tra & Quy trình cải tiến',
-    theme: 'light',
-    notes: 'Chỉ rõ 2 nhánh xử lý: Kết quả tốt → Khen thưởng, động viên; Không đạt → Tìm nguyên nhân → Sửa chữa → Chỉ kỷ luật nếu không khắc phục. Đặt câu hỏi đối đáp cuối slide.',
-    prompt: 'Khi nhân viên không đạt KPI lần đầu, nhà quản trị nên phạt ngay hay tìm nguyên nhân trước?'
-  },
-  {
-    num: 18,
-    section: 'PHẦN 5 · 6 CÔNG CỤ KIỂM TRA CHẤT LƯỢNG',
-    title: 'Công cụ 1 & 2: Phiếu kiểm soát & Biểu đồ Pareto (80/20)',
-    theme: 'light',
-    notes: 'Chỉ vào bảng Check Sheet đếm lỗi giao hàng (gạch tally) bên trái và biểu đồ Pareto Recharts bên phải: 2 lỗi đầu (Giao trễ + Sai món) đã chiếm ~76% tổng sự cố!',
-    prompt: 'Với nguồn lực có hạn, bạn nên ưu tiên xử lý nhóm lỗi nào trước dựa trên biểu đồ Pareto?'
-  },
-  {
-    num: 19,
-    section: 'PHẦN 5 · 6 CÔNG CỤ KIỂM TRA CHẤT LƯỢNG',
-    title: 'Công cụ 3: Biểu đồ Xương cá / Nhân quả (Ishikawa)',
-    theme: 'dark',
-    notes: 'Bấm vào từng xương chính (Con người, Quy trình, Công nghệ/Vật tư, Môi trường) để phóng lớn các nguyên nhân phụ dẫn đến vấn đề "Khách hàng đánh giá 1 sao".',
-    prompt: 'Khi nhận đánh giá 1 sao trên Shopee/GrabFood, nguyên nhân thường chỉ do nhân viên hay từ cả quy trình?'
-  },
-  {
-    num: 20,
-    section: 'PHẦN 5 · 6 CÔNG CỤ KIỂM TRA CHẤT LƯỢNG',
-    title: 'Công cụ 4 & 5: Histogram & Control Chart (UCL / CL / LCL)',
-    theme: 'light',
-    notes: 'So sánh 2 biểu đồ Recharts: Histogram cho thấy hình dáng phân bố thời gian giao hàng; Control Chart giám sát theo thời gian và phát hiện điểm đỏ vượt ngưỡng UCL.',
-    prompt: 'Điểm màu đỏ vượt đường UCL trên Control Chart báo hiệu điều gì cho người quản lý?'
-  },
-  {
-    num: 21,
-    section: 'PHẦN 5 · 6 CÔNG CỤ KIỂM TRA CHẤT LƯỢNG',
-    title: 'Công cụ 6: Biểu đồ Phân tán (Scatter Diagram)',
-    theme: 'light',
-    notes: 'Minh họa 5 dạng tương quan (Dương mạnh, Dương yếu, Không tương quan, Âm yếu, Âm mạnh) kèm ví dụ Chi phí quảng cáo vs Doanh số và Thời gian chờ vs Độ hài lòng.',
-    prompt: 'Theo bạn, "Thời gian chờ thanh toán" và "Mức độ hài lòng của khách hàng" có tương quan dương hay âm?'
-  },
-  {
-    num: 22,
-    section: 'PHẦN 6 · TRIẾT LÝ KIỂM SOÁT & TỔNG KẾT',
-    title: 'Kiểm soát Quan liêu (SOPs) vs. Kiểm soát Phân quyền',
-    theme: 'dark',
-    notes: 'Đối chiếu mô hình SOPs chuẩn hóa chặt chẽ (McDonald’s, giao dịch Ngân hàng) với mô hình trao quyền tự chủ (Netflix, công ty công nghệ). Mở câu hỏi đối đáp cho Gen Z.',
-    prompt: 'Nếu bạn là Gen Z mới đi làm, bạn chọn môi trường SOPs rõ ràng hay phân quyền tự chủ?'
-  },
-  {
-    num: 23,
-    section: 'PHẦN 6 · CASE STUDY THỰC CHIẾN',
-    title: 'Case Study tổng hợp: Giải cứu chuỗi F&B Việt Nam',
-    theme: 'light',
-    notes: 'Đọc bối cảnh doanh nghiệp F&B giảm lợi nhuận và tăng đơn hoàn, mời lớp đề xuất giải pháp rồi mở lần lượt Step 1 → Step 2 → Step 3.',
-    prompt: 'Nếu là Giám đốc Vận hành, bạn sẽ dùng công cụ QC nào đầu tiên để "bắt mạch" doanh nghiệp này?'
-  },
-  {
-    num: 24,
-    section: 'PHẦN 6 · MINI-GAME TỔNG KẾT',
-    title: 'Mini-game #3: Ai là Nhà Quản Trị Kiểm Soát Xuất Sắc?',
-    theme: 'dark',
-    notes: 'Chơi 5 câu trắc nghiệm tổng hợp Chương 8 với đồng hồ 15 giây/câu ngay trong game. Tổng kết điểm cuối game và trao thưởng cho đội thắng cuộc!',
-    prompt: 'Sẵn sàng chưa? 5 câu hỏi, 15 giây mỗi câu — đội nào nhanh và chính xác nhất sẽ giành chiến thắng!'
-  },
-  {
-    num: 25,
-    section: 'TỔNG KẾT & Q&A',
-    title: 'Tổng kết 6 trụ cột Chương 8 & Phiên Q&A',
-    theme: 'dark',
-    notes: 'Chốt lại 6 trụ cột kiến thức Chương 8, cảm ơn giảng viên và lớp học, sau đó bấm nút "Chế độ Q&A" để mở màn hình thảo luận hỏi đáp.',
-    prompt: 'Mời cả lớp đặt câu hỏi hoặc chia sẻ trải nghiệm thực tế về kiểm soát tại nơi làm thêm / doanh nghiệp!'
-  }
+  { num: 1, section: 'MỞ ĐẦU', title: 'Trang bìa: Chương 8 — Chức năng Kiểm soát (MAG322)', theme: 'dark', notes: 'Giới thiệu bài thuyết trình chuyên sâu Chương 8 (32 slides): Chức năng Kiểm soát — mắt xích đảm bảo mọi kế hoạch chuyển hóa thành kết quả thực tế.', prompt: 'Theo bạn, một kế hoạch hoàn hảo có tự động mang lại kết quả hoàn hảo không?' },
+  { num: 2, section: 'MỞ ĐẦU', title: 'Khởi động đối đáp: Quán trà sữa giảm 30% doanh thu', theme: 'light', notes: 'Cho lớp bình chọn live 4 phương án A/B/C/D, bấm tăng thanh phiếu rồi chốt dẫn nhập vào tư duy đo lường và kiểm soát.', prompt: 'Quán trà sữa giảm 30% doanh thu tháng này — bạn bấm chọn hành động nào đầu tiên?' },
+  { num: 3, section: 'MỞ ĐẦU', title: 'Bản đồ 6 chặng khám phá chuyên sâu (32 Slides)', theme: 'dark', notes: 'Giới thiệu 6 chặng kiến thức bám sát giáo trình MAG322 cùng 3 mini-game, mô phỏng Điểm hòa vốn và Case Study thực chiến.', prompt: 'Trong 6 chặng này, phần nào bạn thấy ứng dụng trực tiếp nhất cho ngành Tài chính – Ngân hàng?' },
+
+  // PHẦN 1 (04 - 09)
+  { num: 4, section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC', title: 'Case thực tế: Thất bại hàng tỷ USD vì thiếu kiểm soát', theme: 'light', notes: 'Phân tích sâu 2 case: Samsung Galaxy Note 7 (5,3 tỷ USD) và chuỗi F&B thất thoát nguyên liệu + gian lận POS. Lật câu hỏi đối đáp.', prompt: 'Kế hoạch rất đẹp, nhân viên rất chăm, vậy lỗ hổng thực sự nằm ở đâu?' },
+  { num: 5, section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC', title: 'Định nghĩa chuẩn, Bản chất & 4 Trọng điểm cốt lõi', theme: 'light', notes: 'Trình bày định nghĩa giáo trình HUB, 4 đặc trưng bản chất (quá trình liên tục, đã–đang–sẽ xảy ra, phát hiện sai lệch, khắc phục) và 4 thẻ lật mục tiêu.', prompt: 'Kiểm soát chỉ thực hiện sau khi công việc đã hoàn thành — đúng hay sai?' },
+  { num: 6, section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC', title: 'Tầm quan trọng của Kiểm soát & 3 Rủi ro khi buông lỏng', theme: 'dark', notes: 'Phân tích 4 lý do sống còn của kiểm soát trong môi trường VUCA: thích ứng biến động, giảm sai sót dây chuyền, bảo vệ tài sản, trao quyền an toàn.', prompt: 'Trong doanh nghiệp lớn có 500 nhân viên, điều gì xảy ra nếu sếp giao việc xong không kiểm soát?' },
+  { num: 7, section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC', title: 'Hoạch định vs. Kiểm soát — Cặp song sinh quản trị', theme: 'dark', notes: 'So sánh chi tiết 5 tiêu chí giữa Hoạch định và Kiểm soát cùng sơ đồ vòng khép kín 2 chiều.', prompt: 'Vì sao nói Hoạch định và Kiểm soát là “cặp song sinh” không thể tách rời?' },
+  { num: 8, section: 'PHẦN 1 · KHÁI NIỆM & NGUYÊN TẮC', title: '5 Nguyên tắc vàng của công tác Kiểm tra', theme: 'light', notes: 'Bấm qua 5 nguyên tắc (Trọng điểm, Khách quan, Hiệu quả kinh tế, Đưa tới hành động, Phù hợp thực tế) kèm ví dụ doanh nghiệp & lưu ý áp dụng.', prompt: 'Nguyên tắc nào dễ bị vi phạm nhất tại các doanh nghiệp vừa và nhỏ?' },
+  { num: 9, section: 'PHẦN 1 · MINI-GAME #1', title: 'Mini-game #1: Bắt bệnh nguyên tắc kiểm soát', theme: 'dark', notes: '3 tình huống hài hước để 2 đội thi đua ghi điểm trên Scoreboard.', prompt: 'Tình huống này vi phạm nguyên tắc nào trong 5 nguyên tắc kiểm tra?' },
+
+  // PHẦN 2 (10 - 11)
+  { num: 10, section: 'PHẦN 2 · NỘI DUNG KIỂM TRA', title: 'Dashboard 4 Lĩnh vực Kiểm tra trong Doanh nghiệp', theme: 'light', notes: 'Phân tích chi tiết KPI, phương pháp đo và ví dụ thực tế của Sản xuất, Marketing, Nhân sự, Tài chính – Kế toán.', prompt: 'Phòng ban nào khó định lượng tiêu chuẩn kiểm tra nhất?' },
+  { num: 11, section: 'PHẦN 2 · CHUYÊN SÂU NGÂN HÀNG (HUB)', title: 'Kiểm soát chuyên sâu trong Ngân hàng Thương mại', theme: 'dark', notes: 'Góc nhìn chuyên ngành HUB: Kiểm soát rủi ro tín dụng (NPL), Thanh khoản & CAR (Basel II/III), Kiểm soát nội bộ KYC/AML và An ninh giao dịch số.', prompt: 'Tại sao Ngân hàng là ngành có hệ thống kiểm soát nội bộ chặt chẽ bậc nhất?' },
+
+  // PHẦN 3 (12 - 17)
+  { num: 12, section: 'PHẦN 3 · CÁC LOẠI HÌNH KIỂM SOÁT', title: 'Phân loại theo thời điểm: Ngăn ngừa – Đồng thời – Phản hồi', theme: 'light', notes: 'So sánh toàn diện 3 giai đoạn kiểm soát (Mục tiêu, Chi phí, Ưu/Nhược điểm, Case Highlands/Phúc Long) và trụ cột Tài chính.', prompt: 'Loại kiểm soát nào tiết kiệm chi phí khắc phục nhất nhưng khó thiết kế nhất?' },
+  { num: 13, section: 'PHẦN 3 · CÁC LOẠI HÌNH KIỂM SOÁT', title: 'Phân loại theo cơ chế: Đầu ra – Hành vi – Văn hóa DN', theme: 'dark', notes: 'Phân tích sâu 3 cơ chế kiểm soát cùng bảng đối chiếu điều kiện áp dụng và ví dụ doanh nghiệp.', prompt: 'Khi làm việc từ xa (Remote/WFH), cơ chế kiểm soát nào hiệu quả nhất?' },
+  { num: 14, section: 'PHẦN 3 · KIỂM TRA TÀI CHÍNH', title: 'Kiểm tra Tài chính: 3 Báo cáo Tài chính nền tảng', theme: 'light', notes: 'Giải thích cấu trúc, bản chất và các chỉ tiêu trọng yếu cần kiểm tra trong 3 báo cáo tài chính + Câu hỏi dòng tiền.', prompt: 'Công ty báo lãi lớn trên sổ sách nhưng vẫn phá sản vì thiếu gì?' },
+  { num: 15, section: 'PHẦN 3 · KIỂM TRA TÀI CHÍNH', title: 'Công thức & Ý nghĩa 4 Nhóm Tỷ số Tài chính cốt lõi', theme: 'light', notes: 'Hệ thống hóa bảng công thức chi tiết của 4 nhóm tỷ số (Lợi nhuận, Thanh khoản, Đòn bẩy nợ, Hiệu quả hoạt động) + ngưỡng cảnh báo.', prompt: 'Tỷ số nợ trên vốn chủ sở hữu (D/E) quá cao cảnh báo rủi ro gì cho ngân hàng cho vay?' },
+  { num: 16, section: 'PHẦN 3 · MÔ PHỎNG TƯƠNG TÁC', title: 'Phân tích Điểm hòa vốn (Interactive Break-Even Simulator)', theme: 'light', notes: 'Giải thích công thức BEP = FC / (P - VC), kéo 3 thanh trượt trực tiếp để phân tích biên an toàn và độ nhạy lợi nhuận.', prompt: 'Tăng giá bán 10% hay giảm chi phí biến đổi 10% giúp hạ Điểm hòa vốn nhanh hơn?' },
+  { num: 17, section: 'PHẦN 3 · MINI-GAME #2', title: 'Mini-game #2: Định vị nhanh loại kiểm soát', theme: 'dark', notes: '4 tình huống thực chiến để 2 đội phân loại nhanh và cộng điểm.', prompt: 'Tình huống này thuộc loại hình kiểm soát nào?' },
+
+  // PHẦN 4 (18 - 22)
+  { num: 18, section: 'PHẦN 4 · TIÊU CHUẨN & QUY TRÌNH', title: '5 Nhóm Tiêu chuẩn & 10 Đặc điểm Hệ thống Hiệu quả', theme: 'dark', notes: 'Trình bày 5 nhóm tiêu chuẩn (Vật chất, Phi vật chất, Vốn, Chi phí, Doanh thu) và bấm xem giải thích 10 tiêu chuẩn hệ thống kiểm soát hiệu quả.', prompt: 'Vì sao hệ thống kiểm soát cần “Nhấn mạnh ngoại lệ” và “Đa tiêu chí”?' },
+  { num: 19, section: 'PHẦN 4 · QUY TRÌNH KIỂM SOÁT', title: 'Quy trình Kiểm soát 4 Bước & Case KPI Doanh số', theme: 'light', notes: 'Phân tích sâu 4 bước kèm tiêu chí đo lường, biên độ sai lệch chấp nhận được và hướng hiệu chỉnh.', prompt: 'Nếu KPI đặt quá cao khiến 90% nhân viên không đạt, ta nên sửa hành động hay sửa tiêu chuẩn?' },
+  { num: 20, section: 'PHẦN 4 · QUY TRÌNH KIỂM SOÁT', title: 'Vòng Phản hồi Kiểm tra 8 Bước khép kín', theme: 'dark', notes: 'Bấm lần lượt 8 bước trên vòng tròn SVG để phân tích quy trình khép kín từ Công tác mong muốn đến Sửa đổi.', prompt: 'Điều gì xảy ra nếu bỏ qua Bước 6 (Phân tích nguyên nhân) mà nhảy thẳng sang Sửa đổi?' },
+  { num: 21, section: 'PHẦN 4 · TÂM LÝ & HÀNH ĐỘNG', title: 'Ma trận Quyết định Điều chỉnh & Hóa giải Kháng cự Kiểm soát', theme: 'light', notes: 'Phân tích 3 quyết định điều chỉnh (Không làm gì / Sửa hoạt động / Sửa tiêu chuẩn) và 4 cách giảm tâm lý chống đối của nhân viên.', prompt: 'Vì sao nhân viên thường khó chịu khi bị kiểm soát, và nhà quản trị nên làm gì?' },
+  { num: 22, section: 'PHẦN 4 · XỬ LÝ SAU KIỂM TRA', title: 'Xử lý sau Kiểm tra: Khen thưởng, Sửa chữa & Chế tài', theme: 'light', notes: 'Cây quyết định 2 nhánh kèm nguyên tắc khen thưởng kịp thời và quy trình kỷ luật công bằng, nhân văn.', prompt: 'Khi nhân viên không đạt KPI lần đầu, nên phạt ngay hay tìm nguyên nhân trước?' },
+
+  // PHẦN 5 (23 - 27)
+  { num: 23, section: 'PHẦN 5 · 6 CÔNG CỤ QC', title: 'Công cụ #1 & #2: Phiếu Kiểm soát & Biểu đồ Pareto (80/20)', theme: 'light', notes: 'Phân tích bảng Check Sheet 100 lỗi giao hàng và biểu đồ Pareto Recharts với ngưỡng 80%.', prompt: 'Dựa vào Pareto, doanh nghiệp nên ưu tiên ngân sách xử lý lỗi nào trước?' },
+  { num: 24, section: 'PHẦN 5 · 6 CÔNG CỤ QC', title: 'Công cụ #3: Biểu đồ Xương cá / Nhân quả (Ishikawa 4M)', theme: 'dark', notes: 'Bấm phân tích 4 nhóm nguyên nhân Con người – Quy trình – Công nghệ/Vật tư – Môi trường dẫn đến đánh giá 1 sao.', prompt: 'Phương pháp “5 Whys” kết hợp với xương cá Ishikawa giúp tìm ra điều gì?' },
+  { num: 25, section: 'PHẦN 5 · 6 CÔNG CỤ QC', title: 'Công cụ #4 & #5: Histogram & Control Chart (UCL/CL/LCL)', theme: 'light', notes: 'Đọc hình dáng phân bố trên Histogram và phân biệt biến động tự nhiên vs biến động bất thường vượt UCL trên Control Chart.', prompt: 'Khi thấy điểm đỏ vượt UCL vào Thứ 6, bước hành động đầu tiên là gì?' },
+  { num: 26, section: 'PHẦN 5 · 6 CÔNG CỤ QC', title: 'Công cụ #6: Biểu đồ Phân tán (Scatter Diagram — 5 Dạng)', theme: 'light', notes: 'Phân tích 5 dạng tương quan X–Y, hệ số tương quan r và lưu ý “tương quan không đồng nghĩa nhân quả”.', prompt: 'Hãy nêu thêm 1 cặp biến có tương quan âm trong hoạt động ngân hàng!' },
+  { num: 27, section: 'PHẦN 5 · TỔNG HỢP ÔN THI QC', title: 'Bảng Đối chiếu Chọn nhanh 6 Công cụ QC (Thực chiến & Ôn thi)', theme: 'dark', notes: 'Bảng tổng hợp giúp cả lớp so sánh nhanh 6 công cụ QC theo Mục tiêu, Dữ liệu đầu vào và Tình huống áp dụng.', prompt: 'Nếu muốn biết lỗi nào chiếm tỷ trọng lớn nhất để ưu tiên ngân sách, chọn công cụ nào?' },
+
+  // PHẦN 6 (28 - 32)
+  { num: 28, section: 'PHẦN 6 · TRIẾT LÝ KIỂM SOÁT', title: 'Kiểm soát Quan liêu (SOPs) vs. Kiểm soát Phân quyền', theme: 'dark', notes: 'So sánh 5 chiều giữa Bureaucratic Control (McDonald’s, Ngân hàng) và Decentralized Control (Netflix, Tech) + câu hỏi Gen Z.', prompt: 'Là Gen Z mới đi làm, bạn chọn môi trường SOPs rõ ràng hay phân quyền tự chủ?' },
+  { num: 29, section: 'PHẦN 6 · KIỂM SOÁT HIỆN ĐẠI', title: 'Kiểm soát Kỷ nguyên Số: Balanced Scorecard (BSC) & AI', theme: 'light', notes: 'Giới thiệu 4 khía cạnh Thẻ điểm cân bằng BSC (Kaplan & Norton) và xu hướng kiểm soát thời gian thực bằng ERP, IoT, AI.', prompt: 'Vì sao doanh nghiệp hiện đại không chỉ kiểm soát bằng chỉ số tài chính mà cần thêm BSC?' },
+  { num: 30, section: 'PHẦN 6 · CASE STUDY THỰC CHIẾN', title: 'Case Study tổng hợp: Giải cứu chuỗi F&B Việt Nam', theme: 'light', notes: 'Bấm mở lần lượt 3 lớp giải pháp tích hợp toàn bộ kiến thức Chương 8 (QC → Loại hình → Xử lý & KPI).', prompt: 'Nếu là Giám đốc Vận hành, bạn đặt KPI mục tiêu sau 30 ngày cải tiến là bao nhiêu?' },
+  { num: 31, section: 'PHẦN 6 · MINI-GAME TỔNG KẾT', title: 'Mini-game #3: Ai là Nhà Quản Trị Kiểm Soát Xuất Sắc?', theme: 'dark', notes: '5 câu trắc nghiệm tổng hợp Chương 8 với đồng hồ 15s/câu, tổng kết điểm và bắn pháo hoa!', prompt: 'Sẵn sàng vòng về đích 5 câu — 15 giây mỗi câu chưa?' },
+  { num: 32, section: 'TỔNG KẾT & Q&A', title: 'Tổng kết 6 Trụ cột Chương 8 & Phiên Q&A', theme: 'dark', notes: 'Chốt toàn bộ 6 trụ cột kiến thức Chương 8, cảm ơn giảng viên & lớp, mở chế độ Q&A.', prompt: 'Mời cả lớp đặt câu hỏi thảo luận!' }
 ];

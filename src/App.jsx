@@ -18,30 +18,37 @@ import {
   Slide05,
   Slide06,
   Slide07,
-  Slide08
+  Slide08,
+  Slide09
 } from './slides/SlidesPart1';
 import {
-  Slide09,
   Slide10,
   Slide11,
   Slide12,
   Slide13,
-  Slide14
-} from './slides/SlidesPart2';
-import {
+  Slide14,
   Slide15,
   Slide16,
-  Slide17,
+  Slide17
+} from './slides/SlidesPart2';
+import {
   Slide18,
   Slide19,
   Slide20,
-  Slide21
-} from './slides/SlidesPart3';
-import {
+  Slide21,
   Slide22,
   Slide23,
   Slide24,
-  Slide25
+  Slide25,
+  Slide26
+} from './slides/SlidesPart3';
+import {
+  Slide27,
+  Slide28,
+  Slide29,
+  Slide30,
+  Slide31,
+  Slide32
 } from './slides/SlidesPart4';
 
 const STAGE_W = 1600;
@@ -94,7 +101,6 @@ export default function App() {
     }
   }, []);
 
-  // Keyboard shortcuts
   useEffect(() => {
     const onKey = (e) => {
       const tag = e.target?.tagName;
@@ -129,7 +135,6 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKey);
   }, [next, prev, showGrid, showNotes, toggleFullscreen]);
 
-  // Expose helper for automated testing
   useEffect(() => {
     window.__deck = {
       goTo,
@@ -164,14 +169,20 @@ export default function App() {
       case 21: return <Slide22 />;
       case 22: return <Slide23 />;
       case 23: return <Slide24 />;
-      case 24: return <Slide25 onRestart={() => goTo(0)} />;
+      case 24: return <Slide25 />;
+      case 25: return <Slide26 />;
+      case 26: return <Slide27 />;
+      case 27: return <Slide28 />;
+      case 28: return <Slide29 />;
+      case 29: return <Slide30 />;
+      case 30: return <Slide31 />;
+      case 31: return <Slide32 onRestart={() => goTo(0)} />;
       default: return null;
     }
   };
 
   return (
     <div className="w-screen h-screen bg-slate-950 overflow-hidden relative flex items-center justify-center">
-      {/* Top Progress Bar */}
       <div className="fixed top-0 left-0 right-0 h-1 bg-slate-800/70 z-50">
         <div
           className="h-full bg-gradient-to-r from-amber-400 to-sky-400 transition-all duration-300"
@@ -179,7 +190,6 @@ export default function App() {
         />
       </div>
 
-      {/* Presenter Tools (Notes, Scoreboard, Timer) */}
       <PresenterBar
         slideMeta={currentMeta}
         showNotes={showNotes}
@@ -187,7 +197,6 @@ export default function App() {
         isDarkSlide={isDarkSlide}
       />
 
-      {/* Scaled 16:9 Presentation Stage (1600x900) */}
       <div
         id="slide-stage"
         style={{
@@ -204,7 +213,7 @@ export default function App() {
             initial={{ opacity: 0, x: 24 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -24 }}
-            transition={{ duration: 0.25, ease: 'easeOut' }}
+            transition={{ duration: 0.22, ease: 'easeOut' }}
             className="w-full h-full overflow-hidden"
           >
             {renderSlide()}
@@ -212,7 +221,6 @@ export default function App() {
         </AnimatePresence>
       </div>
 
-      {/* Compact Bottom Navigation Pill */}
       <nav
         aria-label="Điều hướng slide"
         className={`fixed bottom-3 left-1/2 -translate-x-1/2 z-50 flex items-center gap-1.5 px-3 py-1.5 rounded-full backdrop-blur-md border shadow-xl transition-colors ${
@@ -235,7 +243,7 @@ export default function App() {
           type="button"
           onClick={() => setShowGrid(true)}
           className="px-3 py-1 rounded-full text-xs font-extrabold tabular-nums bg-amber-500/15 text-amber-500 hover:bg-amber-500/25 cursor-pointer"
-          title="Xem lưới 25 slides (Phím G)"
+          title="Xem lưới 32 slides (Phím G)"
         >
           {String(index + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
         </button>
@@ -256,7 +264,7 @@ export default function App() {
           type="button"
           onClick={() => setShowGrid(true)}
           className="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold hover:bg-sky-500/15 cursor-pointer"
-          title="Lưới 25 slides (G)"
+          title="Lưới 32 slides (G)"
         >
           <Grid2X2 className="w-3.5 h-3.5" />
           <span>Lưới (G)</span>
@@ -273,12 +281,11 @@ export default function App() {
         </button>
       </nav>
 
-      {/* 25-Slide Grid Overview Modal (Press G) */}
       {showGrid && (
         <div className="fixed inset-0 z-[70] bg-slate-950/92 backdrop-blur-xl p-8 flex flex-col">
           <div className="flex items-center justify-between mb-5 shrink-0">
             <div>
-              <h2 className="text-2xl font-extrabold text-white">Tổng quan 25 Slides — Chương 8: Chức năng Kiểm soát</h2>
+              <h2 className="text-2xl font-extrabold text-white">Tổng quan 32 Slides — Chương 8: Chức năng Kiểm soát</h2>
               <p className="text-sm text-slate-400">Bấm vào bất kỳ slide nào để chuyển tới ngay lập tức</p>
             </div>
             <button
@@ -290,7 +297,7 @@ export default function App() {
             </button>
           </div>
 
-          <div className="grid grid-cols-5 gap-3.5 overflow-y-auto thin-scroll pr-1">
+          <div className="grid grid-cols-4 gap-3 overflow-y-auto thin-scroll pr-1">
             {SLIDES_META.map((m, idx) => (
               <button
                 key={m.num}
@@ -299,19 +306,19 @@ export default function App() {
                   goTo(idx);
                   setShowGrid(false);
                 }}
-                className={`text-left rounded-2xl p-4 border transition flex flex-col justify-between cursor-pointer ${
+                className={`text-left rounded-2xl p-3.5 border transition flex flex-col justify-between cursor-pointer ${
                   idx === index
                     ? 'bg-amber-500/15 border-amber-400 text-white'
                     : 'bg-slate-900 border-slate-700/80 hover:border-sky-400 text-slate-200'
                 }`}
               >
-                <div className="flex items-center justify-between mb-2">
+                <div className="flex items-center justify-between mb-1.5">
                   <span className="text-xs font-extrabold text-amber-400">
                     SLIDE {String(m.num).padStart(2, '0')}
                   </span>
                   <span className={`w-2.5 h-2.5 rounded-full ${m.theme === 'dark' ? 'bg-slate-500' : 'bg-sky-400'}`} />
                 </div>
-                <div className="text-sm font-bold leading-snug mb-2">{m.title}</div>
+                <div className="text-sm font-bold leading-snug mb-1.5">{m.title}</div>
                 <div className="text-[11px] text-slate-400 font-semibold truncate">{m.section}</div>
               </button>
             ))}
